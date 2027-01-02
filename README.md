@@ -82,9 +82,10 @@ Optional integrations:
 The project is a Maven WAR application targeting Java 21 and Jakarta Servlet 6.
 
 ```bash
+
+```cp .env.example .env
 mvn clean package
-docker compose up db
-```
+docker compose up --build
 
 Deploy `target/hiresense.war` to Tomcat 10.1 or run it from a compatible Jakarta EE container.
 
