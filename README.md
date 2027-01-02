@@ -83,19 +83,56 @@ The project is a Maven WAR application targeting Java 21 and Jakarta Servlet 6.
 
 ```bash
 
-```cp .env.example .env
-mvn clean package
-docker compose up --build
 
-Deploy `target/hiresense.war` to Tomcat 10.1 or run it from a compatible Jakarta EE container.
+
+## 🚀 Installation & Deployment
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/avinashbraj/HireSense.git
+cd HireSense
+```
+
+### 2. Configure Environment Variables
+
+```bash
+cp .env.example .env
+```
+
+Update the `.env` file with your required configuration.
+
+### 3. Build the Project
+
+```bash
+mvn clean package
+```
+
+### 4. Run Using Docker
+
+```bash
+docker compose up --build
+```
+
+### 5. Deploy on Apache Tomcat
+
+Alternatively, deploy the generated WAR file:
+
+`target/hiresense.war`
+
+to **Apache Tomcat 10.1** or run it in a compatible Jakarta EE container.
+
+---
 
 ## 🔮 Future Enhancements
 
-- AI-based resume screening.
-- Smart job recommendations based on student skills.
-- Automated candidate-job matching.
-- Real-time application status notifications.
-- Advanced recruiter analytics and dashboards.
+- 🤖 AI-based resume screening.
+- 🎯 Smart job recommendations based on student skills.
+- 🔗 Automated candidate-job matching.
+- 🔔 Real-time application status notifications.
+- 📊 Advanced recruiter analytics and dashboards.
+
+---
 
 ## 👨‍💻 Developer
 
@@ -103,10 +140,13 @@ Deploy `target/hiresense.war` to Tomcat 10.1 or run it from a compatible Jakarta
 
 B.Tech – Computer Science and Engineering
 
-GitHub: [https://github.com/avinashbraj/]
-
-LinkedIn: [https://www.linkedin.com/in/avinash-kumar-997a79235/]
+- **GitHub:** [@avinashbraj](https://github.com/avinashbraj/)
+- **LinkedIn:** [Avinash Kumar](https://www.linkedin.com/in/avinash-kumar-997a79235/)
 
 ---
 
-⭐ **HireSense – Connecting Talent with Opportunities!**
+<p align="center">
+  ⭐ <strong>HireSense – Connecting Talent with Opportunities!</strong>
+  <br>
+  Made  by Avinash Kumar
+</p>
