@@ -20,9 +20,12 @@ import org.json.JSONArray;
 import org.json.JSONObject;
 
 public class AffindaAPI {
-    private static final String API_KEY = "aff_f1f814bbb0bfea6cfe31ff1aed91e7fa5ff98a66";
+    private static final String API_KEY = System.getenv("AFFINDA_API_KEY");
 
     public static String analyzeResume(File resumeFile) throws IOException {
+        if (API_KEY == null || API_KEY.isBlank()) {
+            throw new IOException("AFFINDA_API_KEY is not configured");
+        }
         String boundary = "----WebKitFormBoundary" + UUID.randomUUID();
         String LINE_FEED = "\r\n";
 

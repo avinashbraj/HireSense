@@ -5,8 +5,8 @@ import jakarta.mail.PasswordAuthentication;
 
 public class MyAuthenticator extends Authenticator{
 
-	private static final String EMAIL = "avinashyadavies@gmail.com";
-    private static final String PASSWORD = "vmmvzdyhqeacxfx";
+	private static final String EMAIL = System.getenv("MAIL_USERNAME");
+    private static final String PASSWORD = System.getenv("MAIL_PASSWORD");
 
     @Override
     protected PasswordAuthentication getPasswordAuthentication() {

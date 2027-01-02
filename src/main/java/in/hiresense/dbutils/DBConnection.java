@@ -10,9 +10,10 @@ public class DBConnection {
 
 	public static void openConnection(String url, String username, String password) {
 		try {
+			Class.forName("com.mysql.cj.jdbc.Driver");
 			conn = DriverManager.getConnection(url, username, password);
 			System.out.println("Connection opened successfully");
-		} catch (SQLException ex) {
+		} catch (ClassNotFoundException | SQLException ex) {
 			ex.printStackTrace();
 		}
 

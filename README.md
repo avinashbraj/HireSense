@@ -59,21 +59,34 @@ HireSense/
 
 *Update this structure according to the actual project folders.*
 
-## 🚀 Installation and Setup
+## 🚀 Run with Docker
 
-1. Clone the repository:
+Docker is the fastest way to run the complete application:
 
 ```bash
-git clone [YOUR_GITHUB_REPOSITORY_URL]
+cp .env.example .env
+mvn clean package
+docker compose up --build
 ```
 
-2. Open the project in your preferred IDE.
+Open <http://localhost:8080>. The first startup creates the MySQL schema automatically.
 
-3. Configure the required database connection.
+Optional integrations:
 
-4. Install or configure the required dependencies.
+- Set `AFFINDA_API_KEY` to enable resume parsing.
+- Set `MAIL_USERNAME` and `MAIL_PASSWORD` to enable email features.
+- Change `APP_PORT`, `DB_PASSWORD`, or the mail settings in `.env`.
 
-5. Run the application using the project's configured run command.
+## Run locally
+
+The project is a Maven WAR application targeting Java 21 and Jakarta Servlet 6.
+
+```bash
+mvn clean package
+docker compose up db
+```
+
+Deploy `target/hiresense.war` to Tomcat 10.1 or run it from a compatible Jakarta EE container.
 
 ## 🔮 Future Enhancements
 
